@@ -19,8 +19,8 @@ class Bai1Test {
     @Test
     void sum1() {
         Bai1 bai1 = new Bai1();
-        int[] arr = {1, 2, 3, 4, 5,101};
-        assertEquals(110, bai1.sum(arr));
+        int[] arr = {1, 2, 3, 4, 5,1000};
+        assertEquals(9, bai1.sum(arr));
     } @Test
     void sum2() {
         Bai1 bai1 = new Bai1();
@@ -40,6 +40,11 @@ class Bai1Test {
     void su5m() {
         Bai1 bai1 = new Bai1();
         int[] arr = {1, 2, 3, 4, 5,145};
+        assertEquals(154, bai1.sum(arr));
+    }
+    void su5mvalidate() {
+        Bai1 bai1 = new Bai1();
+        int[] arr = {-1, 2, 3, 4, 5,145};
         assertEquals(154, bai1.sum(arr));
     }
 }
